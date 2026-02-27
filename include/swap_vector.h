@@ -16,6 +16,5 @@ typedef struct
 
 void svec_init(SwapVector* m);
 void svec_push(SwapVector* m, uintptr_t value);
-uintptr_t svec_at(SwapVector* m, size_t index);
 void svec_remove(SwapVector* m, size_t index);
 void svec_pop(SwapVector* m);

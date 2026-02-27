@@ -11,6 +11,8 @@
 # Specify output binary name:
 TARGET			:= swap-vector
 
+CC				:= gcc
+
 
 
 INCLUDES		:= include

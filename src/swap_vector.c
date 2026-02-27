@@ -51,11 +51,6 @@ void svec_push(SwapVector* v, uintptr_t value)
 	UP(this) = value;
 }
 
-uintptr_t svec_at(SwapVector* v, size_t index)
-{
-	return UP(&v->data[index]);
-}
-
 void svec_remove(SwapVector* v, size_t index)
 {
 	v->length -= 1;
@@ -67,7 +62,7 @@ void svec_remove(SwapVector* v, size_t index)
 	}
 	
 	char* this = &v->arena[v->length_bytes];
-	UP(&v->data[index]) = UP(this);
+	v->data[index] = UP(this);
 }
 
 void svec_pop(SwapVector* v)
